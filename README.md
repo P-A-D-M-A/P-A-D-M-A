@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi 👋 I'm Padmavathy M
 
-<!--
-**P-A-D-M-A/P-A-D-M-A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech Computer Science and Business Systems (CSBS)**  
+🏫 PSG Institute of Technology and Applied Research, Coimbatore
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💻 Passionate about Software Development
+- 🎯 Preparing for GATE CS
+- 🌱 Currently learning DBMS, SQL and Operating Systems
+- 🤝 Open Source Contributor
+
+---
+
+## 🛠️ Skills
+
+- Python
+- SQL
+- C
+- HTML
+- CSS
+- Git & GitHub
+
+---
+
+## 📂 Projects
+
+### 🤖 Customer Service ChatBot
+- Built using Python, Flask and Machine Learning
+- Uses TF-IDF and Logistic Regression
+- Automates customer query handling
+
+---
+
+## 🎯 Current Goals
+
+- Crack GATE CS
+- Strengthen DBMS, Operating Systems and Computer Networks
+- Build a strong GitHub portfolio
+- Improve Python and SQL skills
+
+---
+
+## 📫 Contact
+
+📧 **padmavathy16062005@gmail.com**
+
+📍 Coimbatore, Tamil Nadu, India
+
+⭐ Thanks for visiting my profile!
